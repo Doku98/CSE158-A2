@@ -1,0 +1,164 @@
+{
+  "protocol": {
+    "payload": {
+      "frozen_at_utc": "2026-11-29T19:46:55.788171+00:00",
+      "selected": {
+        "gate": "smooth",
+        "alpha": 5.0,
+        "scaling": "rank",
+        "a": 0.25,
+        "d": 0.65
+      },
+      "hard_secondary": {
+        "gate": "hard",
+        "alpha": 0.0,
+        "scaling": "rank",
+        "a": 0.25,
+        "d": 0.65
+      },
+      "warm_weights": {
+        "popularity": 0.6,
+        "bpr": 0.4
+      },
+      "baseline_parameters": {
+        "popularity_tau_days": 730,
+        "bpr_factors": 64,
+        "bpr_reg": 0.001,
+        "bpr_epochs": 20,
+        "bpr_learning_rate": 0.02,
+        "bpr_batch_size": 512,
+        "bpr_seed": 158,
+        "content_features": "ingredients and tags",
+        "content_history_cap": 50,
+        "scaling": "original within-row rank scaling for all components"
+      },
+      "protocol": {
+        "history": "all valid interactions strictly before 2012-01-01",
+        "evaluation": "2012-01-01 inclusive through 2013-01-01 exclusive",
+        "users": "returning users only",
+        "positives": "original implicit-review sampler; at most five queries per user",
+        "candidates": "one positive and 100 unique uniform negatives submitted by query date; exclude user history and all user evaluation-year positives",
+        "candidate_seed": 160,
+        "tie_seed": 158,
+        "metadata": "original immutable snapshot; vocabulary and IDF fit only on pre-cutoff recipes",
+        "cold": "zero interactions before 2012-01-01; fixed throughout year"
+      },
+      "comparisons": [
+        "Smooth gate versus Fixed hybrid (primary)",
+        "Hard switch versus Fixed hybrid (secondary, previously selected hard primary configuration)"
+      ],
+      "metrics": [
+        "AUC",
+        "HR@10",
+        "NDCG@10",
+        "MRR"
+      ],
+      "segments": [
+        "All",
+        "Warm items",
+        "Cold items",
+        "History 1",
+        "History 2-4",
+        "History 5-19",
+        "History 20+"
+      ],
+      "statistics": {
+        "aggregation": "mean within user, then across users independently in each segment",
+        "bootstrap": "paired user differences, 1000 resamples, seed 158, percentile two-sided 95% intervals",
+        "confirmation_rule": "Both overall smooth-minus-fixed HR@10 and NDCG@10 lower 95% bounds must exceed zero. Co-primary intersection rule; no selection among endpoints. Warm/cold, other metrics, history bands and hard switch are secondary descriptive analyses, unadjusted for multiplicity."
+      },
+      "stopping_rule": "One candidate seed and one fixed evaluation of exactly these three models. No 2012 tuning, grid extension, seed selection, or replacement of selected model. Stop after reporting all results, including failures. Exact deterministic replay is permitted only for reproducibility or technical corrections; any correction must be disclosed.",
+      "implementation_sha256": {
+        "models.ipynb": "88ec86ae6dddbfe0fb9b9ee530aef3894ecc1379ab550a7cdacf9234da965796",
+        "advanced_utils.py": "911ae00794c0d83f2859648fbbc658db6bc012d92804e9fc03433bb306965eed",
+        "confirmation_utils.py": "f11ea8ccd8c578ba306a4d2935ddfd2185869747b4517a209b46c0445ef517c3"
+      },
+      "phase2_notebook_sha256": "cf1e356ab2fbabcc915a8371a9620b919108765bb8319d8759c1359955c88947",
+      "phase2_report_sha256": "bc9287dbf2a8db1824abad33854609c1507cea0526b04d8214192cbbd8b085b7",
+      "phase2_selection_sha256": "59c5114cdcf7369a8c2c33e5e35e72232e9af54994858551de920be7cae98761"
+    },
+    "sha256": "91f8228be46a8006d62c739cefb0594a7a199593e57c877c9c4eeebfe451a563"
+  },
+  "cache": {
+    "manifest": {
+      "protocol_sha256": "91f8228be46a8006d62c739cefb0594a7a199593e57c877c9c4eeebfe451a563",
+      "data": {
+        "RAW_recipes.csv": [
+          294520189,
+          "6a8136d1da9e03396a9f52d72200b3fddb8fe103f11e1496effca30ac4e0539f"
+        ],
+        "RAW_interactions.csv": [
+          349436524,
+          "4e278d2f687b1020f5694e51003a7d6174344b51aebbdf4530de88b5c6a78ee4"
+        ]
+      },
+      "versions": {
+        "Python": "3.12.4",
+        "numpy": "2.5.1",
+        "pandas": "3.0.5",
+        "scipy": "1.18.0",
+        "scikit-learn": "1.9.0",
+        "matplotlib": "3.11.2",
+        "ipython": "9.2.0",
+        "jinja2": "3.1.6"
+      },
+      "candidate_sha256": "ec35179259b5c532ed462ba14abf602cf841633e041d7ea7dcdbfabd3385b3a0",
+      "history_sha256": "0ba13425945f01f70eba32ff883828c9819129d90bcd52249443c0d02b72ea60",
+      "history_dates_sha256": "cc09af9cfa1fc9e917ed252aa8c1d01b4944f01d17b625c9603c5802aed27392",
+      "query_sha256": "130df4967a81f3a7a2b1af7f1c58e37972841ba9f1d3b7685d98643457faa247",
+      "query_dates_sha256": "3f0c0ede1d9343f8d4027fe3bd1bc2211014df0fb57c08cd5b452ef8e5ea2f22",
+      "cutoff": "2012-01-01",
+      "feature": "both",
+      "history_cap": 50
+    },
+    "payload_sha256": "f40824225f0ef48fd0095495728aede56507fd66a7df1c4f01cc30d2d1cdcf16",
+    "array_sha256": {
+      "popularity": "9867b5355f931cf77b9c58c8cf734e2b9fb18ffd10026ef75b27a5fde8179f9d",
+      "bpr": "76e0c08ff7456860e7a32c2d8bb28ea838955ceed48ca5d6206d533f5d059e1d",
+      "both": "7c56198af7259123ad676199990694d625104038c89cb98d8694612c64c1ff9c"
+    },
+    "original_component_seconds": {
+      "popularity_fit_and_score": 0.0132779999403283,
+      "bpr_fit": 27.1293821670115,
+      "bpr_score": 0.07247500005178154,
+      "content_dictionary_preparation": 6.240653374930844,
+      "content_fit": 3.194577750051394,
+      "content_score": 1.8835431250045076,
+      "bootstrap": 0.3043318750569597
+    }
+  },
+  "cache_hit": false,
+  "confirmed": true,
+  "decision": "Both co-primary lower 95% bounds exceed zero",
+  "runtime_seconds": 45.57350474991836,
+  "peak_memory_gib": 3.283599853515625,
+  "component_seconds": {
+    "popularity_fit_and_score": 0.0132779999403283,
+    "bpr_fit": 27.1293821670115,
+    "bpr_score": 0.07247500005178154,
+    "content_dictionary_preparation": 6.240653374930844,
+    "content_fit": 3.194577750051394,
+    "content_score": 1.8835431250045076,
+    "bootstrap": 0.3043318750569597
+  },
+  "combination_seconds": {
+    "Fixed hybrid": 0.0014849998988211155,
+    "Smooth gate": 0.007830458926036954,
+    "Hard switch": 0.0061738749500364065
+  },
+  "train_interactions": 905490,
+  "evaluation_year_interactions": 56410,
+  "queries": 14691,
+  "users": 6882,
+  "candidate_sha256": "ec35179259b5c532ed462ba14abf602cf841633e041d7ea7dcdbfabd3385b3a0",
+  "versions": {
+    "Python": "3.12.4",
+    "numpy": "2.5.1",
+    "pandas": "3.0.5",
+    "scipy": "1.18.0",
+    "scikit-learn": "1.9.0",
+    "matplotlib": "3.11.2",
+    "ipython": "9.2.0",
+    "jinja2": "3.1.6"
+  }
+}

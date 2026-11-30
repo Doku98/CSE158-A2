@@ -1,0 +1,80 @@
+{
+  "payload": {
+    "frozen_at_utc": "2026-11-29T19:46:55.788171+00:00",
+    "selected": {
+      "gate": "smooth",
+      "alpha": 5.0,
+      "scaling": "rank",
+      "a": 0.25,
+      "d": 0.65
+    },
+    "hard_secondary": {
+      "gate": "hard",
+      "alpha": 0.0,
+      "scaling": "rank",
+      "a": 0.25,
+      "d": 0.65
+    },
+    "warm_weights": {
+      "popularity": 0.6,
+      "bpr": 0.4
+    },
+    "baseline_parameters": {
+      "popularity_tau_days": 730,
+      "bpr_factors": 64,
+      "bpr_reg": 0.001,
+      "bpr_epochs": 20,
+      "bpr_learning_rate": 0.02,
+      "bpr_batch_size": 512,
+      "bpr_seed": 158,
+      "content_features": "ingredients and tags",
+      "content_history_cap": 50,
+      "scaling": "original within-row rank scaling for all components"
+    },
+    "protocol": {
+      "history": "all valid interactions strictly before 2012-01-01",
+      "evaluation": "2012-01-01 inclusive through 2013-01-01 exclusive",
+      "users": "returning users only",
+      "positives": "original implicit-review sampler; at most five queries per user",
+      "candidates": "one positive and 100 unique uniform negatives submitted by query date; exclude user history and all user evaluation-year positives",
+      "candidate_seed": 160,
+      "tie_seed": 158,
+      "metadata": "original immutable snapshot; vocabulary and IDF fit only on pre-cutoff recipes",
+      "cold": "zero interactions before 2012-01-01; fixed throughout year"
+    },
+    "comparisons": [
+      "Smooth gate versus Fixed hybrid (primary)",
+      "Hard switch versus Fixed hybrid (secondary, previously selected hard primary configuration)"
+    ],
+    "metrics": [
+      "AUC",
+      "HR@10",
+      "NDCG@10",
+      "MRR"
+    ],
+    "segments": [
+      "All",
+      "Warm items",
+      "Cold items",
+      "History 1",
+      "History 2-4",
+      "History 5-19",
+      "History 20+"
+    ],
+    "statistics": {
+      "aggregation": "mean within user, then across users independently in each segment",
+      "bootstrap": "paired user differences, 1000 resamples, seed 158, percentile two-sided 95% intervals",
+      "confirmation_rule": "Both overall smooth-minus-fixed HR@10 and NDCG@10 lower 95% bounds must exceed zero. Co-primary intersection rule; no selection among endpoints. Warm/cold, other metrics, history bands and hard switch are secondary descriptive analyses, unadjusted for multiplicity."
+    },
+    "stopping_rule": "One candidate seed and one fixed evaluation of exactly these three models. No 2012 tuning, grid extension, seed selection, or replacement of selected model. Stop after reporting all results, including failures. Exact deterministic replay is permitted only for reproducibility or technical corrections; any correction must be disclosed.",
+    "implementation_sha256": {
+      "models.ipynb": "88ec86ae6dddbfe0fb9b9ee530aef3894ecc1379ab550a7cdacf9234da965796",
+      "advanced_utils.py": "911ae00794c0d83f2859648fbbc658db6bc012d92804e9fc03433bb306965eed",
+      "confirmation_utils.py": "f11ea8ccd8c578ba306a4d2935ddfd2185869747b4517a209b46c0445ef517c3"
+    },
+    "phase2_notebook_sha256": "cf1e356ab2fbabcc915a8371a9620b919108765bb8319d8759c1359955c88947",
+    "phase2_report_sha256": "bc9287dbf2a8db1824abad33854609c1507cea0526b04d8214192cbbd8b085b7",
+    "phase2_selection_sha256": "59c5114cdcf7369a8c2c33e5e35e72232e9af54994858551de920be7cae98761"
+  },
+  "sha256": "91f8228be46a8006d62c739cefb0594a7a199593e57c877c9c4eeebfe451a563"
+}

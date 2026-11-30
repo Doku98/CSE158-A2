@@ -1,0 +1,98 @@
+{
+  "base_commit": "512a2b94c09bd2023dc9dc3e32c3ac01603cfff0",
+  "remote_main_read_only_verified": "512a2b94c09bd2023dc9dc3e32c3ac01603cfff0",
+  "assets": {
+    "validation_metrics.csv": {
+      "sha256": "9026dcf019364d2ee015a1dbcbd64678b42f67cc0beb62992c528d7d0475d438",
+      "source": "phase2_cache/results/validation_metrics.csv"
+    },
+    "development_metrics.csv": {
+      "sha256": "3d68ec76c6c9dfdb9aa27a4b31460bb5a8cbbf495db30da6b5a2d4b36083b676",
+      "source": "phase2_cache/results/development_metrics.csv"
+    },
+    "validation_grid.csv": {
+      "sha256": "df9431c051f4ee65e9aa9315a2ba4331b40bbcfbe8607cae165751ccd61295e8",
+      "source": "phase2_cache/results/validation_grid.csv"
+    },
+    "development_intervals.csv": {
+      "sha256": "d96025fc16ce0932c24c62a26eb8de95c48c320569307887a74c3f3e4c8cc807",
+      "source": "phase2_cache/results/development_intervals.csv"
+    },
+    "development_diagnostics.csv": {
+      "sha256": "74463b5a43c01de7a3640af9f3524cee40731d051cc2b73c709b6633abd95fbe",
+      "source": "phase2_cache/results/development_diagnostics.csv"
+    },
+    "ablation_intervals.csv": {
+      "sha256": "7b6778877898631abe90f8d5d1a5e907599447bb634690829e4417f332a64ce6",
+      "source": "phase2_cache/results/ablation_intervals.csv"
+    },
+    "confirmation_metrics.csv": {
+      "sha256": "1570cf9cc12dd320346a700cb79ef36844b8555cef70c95762432aae6ce0802c",
+      "source": "phase2_cache/confirmation_results/confirmation_metrics.csv"
+    },
+    "confirmation_intervals.csv": {
+      "sha256": "1dfc16f70c0b66362fc58473c4f2c30255a3b53fa72292bdea93d6784b91cc63",
+      "source": "phase2_cache/confirmation_results/confirmation_intervals.csv"
+    },
+    "three_year_overall.csv": {
+      "sha256": "1e00182a4641e3d66f1e555d98ba9484a041e42d1f8168b9bc9e696ffa872961",
+      "source": "phase2_cache/confirmation_results/three_year_overall.csv"
+    },
+    "confirmation_record.json": {
+      "sha256": "7b04539c5489ba83a92d8ed3ea36d6c357fe6066e5f3d28755a9193b5eed9e8a",
+      "source": "phase2_cache/confirmation_results/confirmation_record.json"
+    },
+    "confirmation_segments.png": {
+      "sha256": "a5922279db534a1482998f464c57b1f389202b1b2787408ff94b3aff9a65c422",
+      "source": "phase2_cache/confirmation_results/confirmation_segments.png"
+    },
+    "validation_pareto.png": {
+      "sha256": "9d7382ade3074f8e4782af8ff8fe0fcd0f391ef375414f480277fd230387a725",
+      "source": "phase2_cache/results/validation_pareto.png"
+    },
+    "ablation_intervals.png": {
+      "sha256": "3d6eae1f9203082d9c529cf674c829ed09085330e5f204abf3bf0ee025e25103",
+      "source": "phase2_cache/results/ablation_intervals.png"
+    },
+    "eda_lag_summary.csv": {
+      "sha256": "e498a6706e9505f2056a99e8e2761a0c3aca718779101bf97ef4c84fe8e73fb2",
+      "source": "reproduction/eda/lag_summary.csv"
+    },
+    "eda_coverage_summary.csv": {
+      "sha256": "199a150b3ce6cf77fecbabde8f28783261571793be376d29b808b2deb5ff4beb",
+      "source": "reproduction/eda/coverage_summary.csv"
+    },
+    "eda_cell6-display3.csv": {
+      "sha256": "4077c0fe5e7d2b5f2e63aa3ad5b5fdf8bfa29ed3632e7c65bc1da560ecdc5aab",
+      "source": "reproduction/eda/cell6-display3.csv"
+    },
+    "eda_cell7-display4.csv": {
+      "sha256": "b0ad5a5d4dd269f1d025425e18dde20bd8abce0c71b5d697601f8fb12933d53b",
+      "source": "reproduction/eda/cell7-display4.csv"
+    },
+    "eda_cell11-figure1.png": {
+      "sha256": "b1350add37e43675b1118783df6fed76a198e5c323cec133f51cf86277445264",
+      "source": "reproduction/eda/cell11-figure1.png"
+    },
+    "eda_cell22-figure1.png": {
+      "sha256": "f5c69e4b870df914a09c415b3bde20ad206c48b3dc40ea9b3a5e2e23487bcbb3",
+      "source": "reproduction/eda/cell22-figure1.png"
+    },
+    "early_baselines_2011.csv": {
+      "sha256": "b3c03008a3105d44799a18fb73a27d74f6edde26b74134e7dadac90353d32407",
+      "source": "reproduction/models/cell20-display9.csv"
+    }
+  },
+  "source_files": {
+    "eda.ipynb": "87af9b3ffa56e099eacdfb8f8bebe80e86f67e6eb547d97c12cb53c54f3eed21",
+    "models.ipynb": "88ec86ae6dddbfe0fb9b9ee530aef3894ecc1379ab550a7cdacf9234da965796",
+    "advanced_models.ipynb": "1040261562b3a065eaf28458cacc27444027fd778e5e6990197e1d66f585a7f0",
+    "advanced_utils.py": "911ae00794c0d83f2859648fbbc658db6bc012d92804e9fc03433bb306965eed",
+    "confirmation_utils.py": "f11ea8ccd8c578ba306a4d2935ddfd2185869747b4517a209b46c0445ef517c3",
+    "test_advanced_models.py": "24093391a0fe115e66bb5b8cfa6eb66b4e5c894495f2d553f66f588cf7e13292",
+    "test_confirmation.py": "a5daff7a5b2e84326c8a3918e0ca882d19d1e4a9b63983db57e7086ad48df250",
+    "CONFIRMATION_PROTOCOL.json": "58a0ef7d25e1dc57c4a4dccf973fd62699e79053d7df4abdc1314b741a8b3c8d",
+    "MODEL_RESULTS.md": "79e131f00952093e1aff84d6ca7fde03e3ceff44274dab7d76a1a3d37cd5d18b"
+  },
+  "purpose": "Reporting integration only; no fitting, sampling, tuning, or new 2012 experiment."
+}

@@ -1,0 +1,393 @@
+model,reference,segment,metric,users,difference,95% low,95% high,split
+Ablation: no BPR,Smooth gate (primary),All,AUC,12592,-0.004888844769165608,-0.0056810524539390094,-0.00409375446712199,validation
+Ablation: no BPR,Smooth gate (primary),All,HR@10,12592,-0.0013103557814485387,-0.0034245288013553623,0.0011295200656501474,validation
+Ablation: no BPR,Smooth gate (primary),All,NDCG@10,12592,0.0007551928404772339,-0.00019606640804288938,0.001791950706302265,validation
+Ablation: no BPR,Smooth gate (primary),All,MRR,12592,0.0011290344238972345,0.00018646096264584132,0.0020365224551995736,validation
+Ablation: no popularity,Smooth gate (primary),All,AUC,12592,-0.0050197744599745865,-0.006141103478398991,-0.0038975908976598985,validation
+Ablation: no popularity,Smooth gate (primary),All,HR@10,12592,-0.011124788225328251,-0.014073022554002525,-0.008261197585768765,validation
+Ablation: no popularity,Smooth gate (primary),All,NDCG@10,12592,-0.008774391570389697,-0.010167974303235254,-0.007459538287662879,validation
+Ablation: no popularity,Smooth gate (primary),All,MRR,12592,-0.007744379546303074,-0.008960444990244521,-0.0065437246917071715,validation
+Ablation: no calibration,Smooth gate (primary),All,AUC,12592,-0.029597118540872512,-0.03110666262971171,-0.028196925627382255,validation
+Ablation: no calibration,Smooth gate (primary),All,HR@10,12592,-0.03133338627700127,-0.035623510959339015,-0.027122180749682125,validation
+Ablation: no calibration,Smooth gate (primary),All,NDCG@10,12592,-0.039663063818899696,-0.042425225845144555,-0.037022452425651414,validation
+Ablation: no calibration,Smooth gate (primary),All,MRR,12592,-0.04255322528374426,-0.04546317088194321,-0.03979425917681849,validation
+Ablation: ingredients,Smooth gate (primary),All,AUC,12592,-0.0009331520012706472,-0.002863104385059289,0.0008776774605569669,validation
+Ablation: ingredients,Smooth gate (primary),All,HR@10,12592,-0.005829097839898347,-0.009450543996188065,-0.0023757478293096102,validation
+Ablation: ingredients,Smooth gate (primary),All,NDCG@10,12592,-0.002007583398570586,-0.003569501545374668,-0.0004644821466040244,validation
+Ablation: ingredients,Smooth gate (primary),All,MRR,12592,-0.0005913505895078549,-0.0018458193891284893,0.0007443522911544636,validation
+Ablation: tags,Smooth gate (primary),All,AUC,12592,-0.004048311096992799,-0.005539546603663708,-0.0026385458028907326,validation
+Ablation: tags,Smooth gate (primary),All,HR@10,12592,-0.004557126217704362,-0.007459928261329935,-0.001616072373994071,validation
+Ablation: tags,Smooth gate (primary),All,NDCG@10,12592,-0.0027569019429608617,-0.003928015973860033,-0.001541925262609424,validation
+Ablation: tags,Smooth gate (primary),All,MRR,12592,-0.002167855470444042,-0.0031339390259101972,-0.001161817560256518,validation
+Ablation: no content variation,Smooth gate (primary),All,AUC,12592,-0.006701662431173231,-0.008977940358958072,-0.0044918625582380306,validation
+Ablation: no content variation,Smooth gate (primary),All,HR@10,12592,-0.017493911478187206,-0.021376237558237966,-0.013783586139347727,validation
+Ablation: no content variation,Smooth gate (primary),All,NDCG@10,12592,-0.00976297071558281,-0.011348083876676079,-0.008214458009397239,validation
+Ablation: no content variation,Smooth gate (primary),All,MRR,12592,-0.007792663070481796,-0.009130835554630705,-0.006440386484342075,validation
+Ablation: constant gate,Smooth gate (primary),All,AUC,12592,-0.039522792249047006,-0.042153753209709814,-0.037219140955897775,validation
+Ablation: constant gate,Smooth gate (primary),All,HR@10,12592,-0.02440570732740364,-0.028542824809402605,-0.020333975275307007,validation
+Ablation: constant gate,Smooth gate (primary),All,NDCG@10,12592,-0.0624466704541859,-0.0659012186357672,-0.05905158102081723,validation
+Ablation: constant gate,Smooth gate (primary),All,MRR,12592,-0.0740234708868903,-0.07796546310942595,-0.0701794157801537,validation
+Ablation: no BPR,Smooth gate (primary),Warm items,AUC,11634,-0.0012581155807690108,-0.0021142260830324883,-0.0003749020471606222,validation
+Ablation: no BPR,Smooth gate (primary),Warm items,HR@10,11634,0.001823677726204802,-0.0005805183084063946,0.0045459071113403225,validation
+Ablation: no BPR,Smooth gate (primary),Warm items,NDCG@10,11634,0.0021289057576102098,0.0009836593862101227,0.003230068063108831,validation
+Ablation: no BPR,Smooth gate (primary),Warm items,MRR,11634,0.0021136388547860403,0.0010609450975665356,0.0031575938188736583,validation
+Ablation: no popularity,Smooth gate (primary),Warm items,AUC,11634,-0.009477938227035701,-0.010741153085783087,-0.008315037641109404,validation
+Ablation: no popularity,Smooth gate (primary),Warm items,HR@10,11634,-0.007909288865967565,-0.011141660936336032,-0.004841878688900348,validation
+Ablation: no popularity,Smooth gate (primary),Warm items,NDCG@10,11634,-0.00821105484867611,-0.009668753237131476,-0.006862799564213521,validation
+Ablation: no popularity,Smooth gate (primary),Warm items,MRR,11634,-0.008308096439120399,-0.009723896893070122,-0.006970609523737086,validation
+Ablation: no calibration,Smooth gate (primary),Warm items,AUC,11634,-0.01019041888716979,-0.01152104517649426,-0.008902596556071344,validation
+Ablation: no calibration,Smooth gate (primary),Warm items,HR@10,11634,-0.040175348117586385,-0.04480040542089258,-0.03550484212939068,validation
+Ablation: no calibration,Smooth gate (primary),Warm items,NDCG@10,11634,-0.05557216156549523,-0.05839787986303872,-0.052698959444944085,validation
+Ablation: no calibration,Smooth gate (primary),Warm items,MRR,11634,-0.05830706365625132,-0.061149890831991335,-0.055204439369521456,validation
+Ablation: ingredients,Smooth gate (primary),Warm items,AUC,11634,-0.005596011689874505,-0.007114151767807043,-0.004147129283422159,validation
+Ablation: ingredients,Smooth gate (primary),Warm items,HR@10,11634,-0.007776058678585754,-0.010871153515557855,-0.004830668729585709,validation
+Ablation: ingredients,Smooth gate (primary),Warm items,NDCG@10,11634,-0.0026437198917561126,-0.004082647871031643,-0.0013046386276999776,validation
+Ablation: ingredients,Smooth gate (primary),Warm items,MRR,11634,-0.0009502773503481027,-0.0023064590311737423,0.0004953929118121306,validation
+Ablation: tags,Smooth gate (primary),Warm items,AUC,11634,-0.004683764540713999,-0.005901009254483994,-0.0034438307618474676,validation
+Ablation: tags,Smooth gate (primary),Warm items,HR@10,11634,-0.005912268637900407,-0.008590517735373327,-0.0033493782591255523,validation
+Ablation: tags,Smooth gate (primary),Warm items,NDCG@10,11634,-0.0035113878838054524,-0.004668597645165357,-0.002347043836355696,validation
+Ablation: tags,Smooth gate (primary),Warm items,MRR,11634,-0.0027503616572958833,-0.003792508547741657,-0.0017242288778086697,validation
+Ablation: no content variation,Smooth gate (primary),Warm items,AUC,11634,-0.004235910549538708,-0.0061482158973697795,-0.002358981397914169,validation
+Ablation: no content variation,Smooth gate (primary),Warm items,HR@10,11634,0.013562260042404444,0.010087781502492706,0.016589916050656094,validation
+Ablation: no content variation,Smooth gate (primary),Warm items,NDCG@10,11634,-0.00019315834350130384,-0.001744177428031481,0.0013848891031433888,validation
+Ablation: no content variation,Smooth gate (primary),Warm items,MRR,11634,-0.004045519119542352,-0.0056415649115216454,-0.0025025288949140495,validation
+Ablation: constant gate,Smooth gate (primary),Warm items,AUC,11634,0.018292891524840982,0.016823435440662303,0.019760560104005537,validation
+Ablation: constant gate,Smooth gate (primary),Warm items,HR@10,11634,0.0058134204343590614,0.001986992149447026,0.009482837659732964,validation
+Ablation: constant gate,Smooth gate (primary),Warm items,NDCG@10,11634,-0.059826872222501035,-0.06364280212074584,-0.056131949525722105,validation
+Ablation: constant gate,Smooth gate (primary),Warm items,MRR,11634,-0.07675283321641306,-0.08126353552603978,-0.07231618006249269,validation
+Ablation: no BPR,Smooth gate (primary),Cold items,AUC,3504,-0.02366217180365297,-0.02448073095034253,-0.022830075746765762,validation
+Ablation: no BPR,Smooth gate (primary),Cold items,HR@10,3504,-0.01729927701674277,-0.022745790525114152,-0.012232448630136995,validation
+Ablation: no BPR,Smooth gate (primary),Cold items,NDCG@10,3504,-0.006086079926947768,-0.007681208993729389,-0.004544350913256925,validation
+Ablation: no BPR,Smooth gate (primary),Cold items,MRR,3504,-0.0036601341038382464,-0.00400716399437075,-0.003361169546972758,validation
+Ablation: no popularity,Smooth gate (primary),Cold items,AUC,3504,0.01607160863774734,0.014884638389459645,0.017254205907534237,validation
+Ablation: no popularity,Smooth gate (primary),Cold items,HR@10,3504,-0.03320966514459665,-0.03970759608066971,-0.027025423325722976,validation
+Ablation: no popularity,Smooth gate (primary),Cold items,NDCG@10,3504,-0.01220895235351536,-0.0140585125624945,-0.010294648109844953,validation
+Ablation: no popularity,Smooth gate (primary),Cold items,MRR,3504,-0.0038354655044234355,-0.004245723504072639,-0.0034245502687368255,validation
+Ablation: no calibration,Smooth gate (primary),Cold items,AUC,3504,-0.13948228215372907,-0.1430783854166665,-0.136119811881659,validation
+Ablation: no calibration,Smooth gate (primary),Cold items,HR@10,3504,0.024124809741248098,0.017835449961948253,0.030798135464231352,validation
+Ablation: no calibration,Smooth gate (primary),Cold items,NDCG@10,3504,0.05692809222887521,0.05208430371310839,0.06147411747159529,validation
+Ablation: no calibration,Smooth gate (primary),Cold items,MRR,3504,0.05335215665207502,0.04754881579942789,0.0589022498501444,validation
+Ablation: ingredients,Smooth gate (primary),Cold items,AUC,3504,0.024554699391171997,0.017353114892503765,0.03205213387081419,validation
+Ablation: ingredients,Smooth gate (primary),Cold items,HR@10,3504,0.011572488584474886,-0.0014371670471841653,0.025076579147640804,validation
+Ablation: ingredients,Smooth gate (primary),Cold items,NDCG@10,3504,0.004440437356384617,0.0001275473468296767,0.008782051144247969,validation
+Ablation: ingredients,Smooth gate (primary),Cold items,MRR,3504,0.0030022450520113472,0.0016274568062622167,0.004513507315107731,validation
+Ablation: tags,Smooth gate (primary),Cold items,AUC,3504,0.00318968797564688,-0.0026006106116818815,0.00920034306031202,validation
+Ablation: tags,Smooth gate (primary),Cold items,HR@10,3504,0.011015981735159816,-0.00040013793759513164,0.02316959189497716,validation
+Ablation: tags,Smooth gate (primary),Cold items,NDCG@10,3504,0.004303029937402912,0.0005010561943030085,0.008332437358738188,validation
+Ablation: tags,Smooth gate (primary),Cold items,MRR,3504,0.002312347863351459,0.0010785596068177811,0.0037140647443958167,validation
+Ablation: no content variation,Smooth gate (primary),Cold items,AUC,3504,-0.019268835616438353,-0.02743421684741251,-0.011459569420662124,validation
+Ablation: no content variation,Smooth gate (primary),Cold items,HR@10,3504,-0.1872574200913242,-0.19931899257990876,-0.17551322298325722,validation
+Ablation: no content variation,Smooth gate (primary),Cold items,NDCG@10,3504,-0.06140196677540898,-0.06546619086958436,-0.05752845222419074,validation
+Ablation: no content variation,Smooth gate (primary),Cold items,MRR,3504,-0.027373908333568703,-0.028922182926669877,-0.025892537146390063,validation
+Ablation: constant gate,Smooth gate (primary),Cold items,AUC,3504,-0.3604342180365297,-0.36422601431697454,-0.35664771154395225,validation
+Ablation: constant gate,Smooth gate (primary),Cold items,HR@10,3504,-0.1872574200913242,-0.19931899257990876,-0.17551322298325722,validation
+Ablation: constant gate,Smooth gate (primary),Cold items,NDCG@10,3504,-0.06140196677540898,-0.06546619086958436,-0.05752845222419074,validation
+Ablation: constant gate,Smooth gate (primary),Cold items,MRR,3504,-0.0403445781259713,-0.04178422540280281,-0.03895204780576808,validation
+Ablation: no BPR,Smooth gate (primary),History 1,AUC,2427,-0.005686169482213981,-0.007779990729295419,-0.0036928512566955086,validation
+Ablation: no BPR,Smooth gate (primary),History 1,HR@10,2427,-0.005864579041340475,-0.011591814311220985,0.00013837384974591232,validation
+Ablation: no BPR,Smooth gate (primary),History 1,NDCG@10,2427,-0.0008465883704001331,-0.0031786797491564385,0.0018931579066722428,validation
+Ablation: no BPR,Smooth gate (primary),History 1,MRR,2427,0.0005112656569097356,-0.0016616614982543638,0.0031078510845893043,validation
+Ablation: no popularity,Smooth gate (primary),History 1,AUC,2427,-0.002124879824199971,-0.004819687371240206,0.0007181019090784278,validation
+Ablation: no popularity,Smooth gate (primary),History 1,HR@10,2427,-0.009593462436478505,-0.016536190083779705,-0.0021765554182117844,validation
+Ablation: no popularity,Smooth gate (primary),History 1,NDCG@10,2427,-0.010169891671740502,-0.01327205904718866,-0.006924871435328379,validation
+Ablation: no popularity,Smooth gate (primary),History 1,MRR,2427,-0.010016039641135517,-0.013271309712426958,-0.006982830014647193,validation
+Ablation: no calibration,Smooth gate (primary),History 1,AUC,2427,-0.03124196538936959,-0.03501175576843842,-0.027361148022249798,validation
+Ablation: no calibration,Smooth gate (primary),History 1,HR@10,2427,-0.0357643180881747,-0.04634871583573685,-0.02407567641807446,validation
+Ablation: no calibration,Smooth gate (primary),History 1,NDCG@10,2427,-0.05116820083351569,-0.05833562969447031,-0.04399823543093949,validation
+Ablation: no calibration,Smooth gate (primary),History 1,MRR,2427,-0.056342778780902575,-0.06395277863125635,-0.048784779128233986,validation
+Ablation: ingredients,Smooth gate (primary),History 1,AUC,2427,0.0009366845213569577,-0.003671630785606373,0.0055644554319461675,validation
+Ablation: ingredients,Smooth gate (primary),History 1,HR@10,2427,-0.009359978024996565,-0.017780696332921297,-0.0009396030765004814,validation
+Ablation: ingredients,Smooth gate (primary),History 1,NDCG@10,2427,-0.004511739068778571,-0.008565031726306465,-0.0006294579474003971,validation
+Ablation: ingredients,Smooth gate (primary),History 1,MRR,2427,-0.0028576339410800915,-0.006285037021378289,0.000583600001255634,validation
+Ablation: tags,Smooth gate (primary),History 1,AUC,2427,-0.0072805246532069755,-0.010757957354758969,-0.00393110063864854,validation
+Ablation: tags,Smooth gate (primary),History 1,HR@10,2427,-0.005988188435654444,-0.01353007828594973,0.0017468410932564176,validation
+Ablation: tags,Smooth gate (primary),History 1,NDCG@10,2427,-0.003871700396789762,-0.007106456030435703,-0.0007687039887644973,validation
+Ablation: tags,Smooth gate (primary),History 1,MRR,2427,-0.003554681508642689,-0.006302371844347708,-0.0009652803284923568,validation
+Ablation: no content variation,Smooth gate (primary),History 1,AUC,2427,-0.001453543469303665,-0.007129632777091062,0.004615779940942175,validation
+Ablation: no content variation,Smooth gate (primary),History 1,HR@10,2427,-0.017408323032550473,-0.027001957148743306,-0.007587728334020053,validation
+Ablation: no content variation,Smooth gate (primary),History 1,NDCG@10,2427,-0.00914230926940049,-0.013231892156764253,-0.005129620606270547,validation
+Ablation: no content variation,Smooth gate (primary),History 1,MRR,2427,-0.007029156209449901,-0.010545813280266663,-0.0035007160068745674,validation
+Ablation: constant gate,Smooth gate (primary),History 1,AUC,2427,-0.036076775168246124,-0.04268612656228547,-0.02909603248180195,validation
+Ablation: constant gate,Smooth gate (primary),History 1,HR@10,2427,-0.030950418898502956,-0.041918005768438425,-0.019184693036670787,validation
+Ablation: constant gate,Smooth gate (primary),History 1,NDCG@10,2427,-0.07950882710415025,-0.08819708519723383,-0.0701948456494249,validation
+Ablation: constant gate,Smooth gate (primary),History 1,MRR,2427,-0.09340891235238258,-0.10362054445140467,-0.08260407416566182,validation
+Ablation: no BPR,Smooth gate (primary),History 2-4,AUC,3065,-0.004834801522566613,-0.006441556552474181,-0.0031577338227297413,validation
+Ablation: no BPR,Smooth gate (primary),History 2-4,HR@10,3065,0.0019684611201740074,-0.002725666122892876,0.007074768896139207,validation
+Ablation: no BPR,Smooth gate (primary),History 2-4,NDCG@10,3065,0.0015585881700116745,-0.0005076094318317821,0.0036591760241479025,validation
+Ablation: no BPR,Smooth gate (primary),History 2-4,MRR,3065,0.0009863346386702753,-0.0010594603258590304,0.0031638813282125642,validation
+Ablation: no popularity,Smooth gate (primary),History 2-4,AUC,3065,-0.004003017944535074,-0.006399651984774326,-0.0016303745241979357,validation
+Ablation: no popularity,Smooth gate (primary),History 2-4,HR@10,3065,-0.013012506797172377,-0.019560087003806428,-0.007334148994018489,validation
+Ablation: no popularity,Smooth gate (primary),History 2-4,NDCG@10,3065,-0.009301503118179155,-0.01215711889767014,-0.006715546154235694,validation
+Ablation: no popularity,Smooth gate (primary),History 2-4,MRR,3065,-0.0076876770477814875,-0.010185392918105756,-0.005172382061392936,validation
+Ablation: no calibration,Smooth gate (primary),History 2-4,AUC,3065,-0.02845522022838499,-0.03166878398586203,-0.025345276644915784,validation
+Ablation: no calibration,Smooth gate (primary),History 2-4,HR@10,3065,-0.03181620445894508,-0.04073504622077219,-0.022924143556280613,validation
+Ablation: no calibration,Smooth gate (primary),History 2-4,NDCG@10,3065,-0.040174940904541,-0.04610303381537982,-0.03435049249281412,validation
+Ablation: no calibration,Smooth gate (primary),History 2-4,MRR,3065,-0.04266185222425749,-0.04875270263721506,-0.03654770014203242,validation
+Ablation: ingredients,Smooth gate (primary),History 2-4,AUC,3065,-0.0038470908102229465,-0.007707485046220797,6.319671016857241e-05,validation
+Ablation: ingredients,Smooth gate (primary),History 2-4,HR@10,3065,-0.006025013594344753,-0.013649945622620988,0.001623572593800975,validation
+Ablation: ingredients,Smooth gate (primary),History 2-4,NDCG@10,3065,-0.0014606301577348318,-0.0047268069071522345,0.0017008355091203443,validation
+Ablation: ingredients,Smooth gate (primary),History 2-4,MRR,3065,-5.7909324603294104e-05,-0.0028088068503445214,0.0028001598130130622,validation
+Ablation: tags,Smooth gate (primary),History 2-4,AUC,3065,-0.003646166394779772,-0.006644510603588902,-0.000672215878194668,validation
+Ablation: tags,Smooth gate (primary),History 2-4,HR@10,3065,-0.01058727569331158,-0.016709760739532356,-0.0038597063621533473,validation
+Ablation: tags,Smooth gate (primary),History 2-4,NDCG@10,3065,-0.00485227068318999,-0.0073355418888578295,-0.002382994212919939,validation
+Ablation: tags,Smooth gate (primary),History 2-4,MRR,3065,-0.0028024455690664704,-0.004906606956011525,-0.0008282019897108514,validation
+Ablation: no content variation,Smooth gate (primary),History 2-4,AUC,3065,-0.006323191952147907,-0.01118204866775421,-0.0014169032082653617,validation
+Ablation: no content variation,Smooth gate (primary),History 2-4,HR@10,3065,-0.012702555736813486,-0.021535209352909188,-0.004083061446438283,validation
+Ablation: no content variation,Smooth gate (primary),History 2-4,NDCG@10,3065,-0.009596757993852113,-0.013004448748346829,-0.006246611512026569,validation
+Ablation: no content variation,Smooth gate (primary),History 2-4,MRR,3065,-0.009134436640578775,-0.01198809042937195,-0.006387012936142001,validation
+Ablation: constant gate,Smooth gate (primary),History 2-4,AUC,3065,-0.03814972811310495,-0.043548096112017466,-0.032736240483958706,validation
+Ablation: constant gate,Smooth gate (primary),History 2-4,HR@10,3065,-0.022702555736813484,-0.031490348015225704,-0.01326291462751495,validation
+Ablation: constant gate,Smooth gate (primary),History 2-4,NDCG@10,3065,-0.06873556980350619,-0.07614944064726965,-0.061262026587272,validation
+Ablation: constant gate,Smooth gate (primary),History 2-4,MRR,3065,-0.08256151299248632,-0.09125199428675666,-0.07398568749350648,validation
+Ablation: no BPR,Smooth gate (primary),History 5-19,AUC,3878,-0.004770134949286574,-0.006114353941034884,-0.0034406072717895744,validation
+Ablation: no BPR,Smooth gate (primary),History 5-19,HR@10,3878,-0.0007950833763108133,-0.004861505071342618,0.0029956377858002415,validation
+Ablation: no BPR,Smooth gate (primary),History 5-19,NDCG@10,3878,0.0008908667793860863,-0.0010430067956696666,0.002769488544557543,validation
+Ablation: no BPR,Smooth gate (primary),History 5-19,MRR,3878,0.0011878264950527053,-0.0006980740991343129,0.0030945539782788736,validation
+Ablation: no popularity,Smooth gate (primary),History 5-19,AUC,3878,-0.004492221076156095,-0.006310557955131546,-0.002387150270758122,validation
+Ablation: no popularity,Smooth gate (primary),History 5-19,HR@10,3878,-0.007821901323706379,-0.013125429774798027,-0.0019549381124290832,validation
+Ablation: no popularity,Smooth gate (primary),History 5-19,NDCG@10,3878,-0.007871611812035275,-0.010285026274238714,-0.0054834307714926615,validation
+Ablation: no popularity,Smooth gate (primary),History 5-19,MRR,3878,-0.0076996857468720386,-0.009764185497029825,-0.0056285189466330505,validation
+Ablation: no calibration,Smooth gate (primary),History 5-19,AUC,3878,-0.025675305140106585,-0.028208378996905658,-0.02320610817431666,validation
+Ablation: no calibration,Smooth gate (primary),History 5-19,HR@10,3878,-0.026654632972322505,-0.03358002406738871,-0.019734076843733937,validation
+Ablation: no calibration,Smooth gate (primary),History 5-19,NDCG@10,3878,-0.03797144579679722,-0.04290566410244365,-0.033239132492549534,validation
+Ablation: no calibration,Smooth gate (primary),History 5-19,MRR,3878,-0.0417747449037969,-0.047274231228110815,-0.036747944941475506,validation
+Ablation: ingredients,Smooth gate (primary),History 5-19,AUC,3878,-0.0022792246862643976,-0.005290707731648605,0.0010391111182740213,validation
+Ablation: ingredients,Smooth gate (primary),History 5-19,HR@10,3878,-0.007392126525700533,-0.013152720474471392,-0.0015642728210417754,validation
+Ablation: ingredients,Smooth gate (primary),History 5-19,NDCG@10,3878,-0.0024587216257211312,-0.0049655063883338735,0.00017072012839848335,validation
+Ablation: ingredients,Smooth gate (primary),History 5-19,MRR,3878,-0.0005301604020485526,-0.002848489968593951,0.001925153878970415,validation
+Ablation: tags,Smooth gate (primary),History 5-19,AUC,3878,-0.00535890493381468,-0.007942630973869701,-0.0029672216133745915,validation
+Ablation: tags,Smooth gate (primary),History 5-19,HR@10,3878,-0.0024840983324737834,-0.007426615953240503,0.0024372528794911466,validation
+Ablation: tags,Smooth gate (primary),History 5-19,NDCG@10,3878,-0.0024460981516199022,-0.0044458240779724255,-0.00031854773576595215,validation
+Ablation: tags,Smooth gate (primary),History 5-19,MRR,3878,-0.0026122229147823245,-0.0043192831424885975,-0.0008804304032139683,validation
+Ablation: no content variation,Smooth gate (primary),History 5-19,AUC,3878,-0.011435834622657728,-0.014956293514698306,-0.007431498732164341,validation
+Ablation: no content variation,Smooth gate (primary),History 5-19,HR@10,3878,-0.021536015128072895,-0.028292719614921826,-0.015188133917827062,validation
+Ablation: no content variation,Smooth gate (primary),History 5-19,NDCG@10,3878,-0.010597405554470024,-0.013433434652609866,-0.007984766586285346,validation
+Ablation: no content variation,Smooth gate (primary),History 5-19,MRR,3878,-0.007648981670078787,-0.010217956747837228,-0.0052310024961499555,validation
+Ablation: constant gate,Smooth gate (primary),History 5-19,AUC,3878,-0.03729284854736118,-0.0412580147627643,-0.033387061629706005,validation
+Ablation: constant gate,Smooth gate (primary),History 5-19,HR@10,3878,-0.02117500429774798,-0.027852200446965812,-0.014573233625580218,validation
+Ablation: constant gate,Smooth gate (primary),History 5-19,NDCG@10,3878,-0.05857660818568202,-0.06454068549828076,-0.052618680542540534,validation
+Ablation: constant gate,Smooth gate (primary),History 5-19,MRR,3878,-0.07018741494814106,-0.07737096872145487,-0.06354592188249289,validation
+Ablation: no BPR,Smooth gate (primary),History 20+,AUC,3222,-0.0044825418994413405,-0.005868261819780675,-0.0030715012673287858,validation
+Ablation: no BPR,Smooth gate (primary),History 20+,HR@10,3222,-0.001619077177736395,-0.005478093316780465,0.0021781243534036814,validation
+Ablation: no BPR,Smooth gate (primary),History 20+,NDCG@10,3222,0.001034203634607519,-0.0005593890735858838,0.002588424155907025,validation
+Ablation: no BPR,Smooth gate (primary),History 20+,MRR,3222,0.001659358442289032,0.00020200909431668202,0.0030803762132592155,validation
+Ablation: no popularity,Smooth gate (primary),History 20+,AUC,3222,-0.008802555348644733,-0.010566781760811111,-0.006955591764949326,validation
+Ablation: no popularity,Smooth gate (primary),History 20+,HR@10,3222,-0.014457893647837781,-0.019048339540658012,-0.009749379267535682,validation
+Ablation: no popularity,Smooth gate (primary),History 20+,NDCG@10,3222,-0.008308377995884839,-0.010296264337036563,-0.006027332255681089,validation
+Ablation: no popularity,Smooth gate (primary),History 20+,MRR,3222,-0.006140964481748103,-0.008123575301616417,-0.0041417341687695515,validation
+Ablation: no calibration,Smooth gate (primary),History 20+,AUC,3222,-0.03416467515001035,-0.0364790341144217,-0.03159058297123936,validation
+Ablation: no calibration,Smooth gate (primary),History 20+,HR@10,3222,-0.03316780467618457,-0.039471601489758076,-0.02669847920546252,validation
+Ablation: no calibration,Smooth gate (primary),History 20+,NDCG@10,3222,-0.03254581487034284,-0.03653858711810081,-0.028693615226811207,validation
+Ablation: no calibration,Smooth gate (primary),History 20+,MRR,3222,-0.03299976749453243,-0.03727167793661368,-0.028512072243438737,validation
+Ablation: ingredients,Smooth gate (primary),History 20+,AUC,3222,0.0020504603765776957,-0.000996143052969168,0.005169110800744873,validation
+Ablation: ingredients,Smooth gate (primary),History 20+,HR@10,3222,-0.0011018001241464928,-0.007588713014690667,0.005060521415270015,validation
+Ablation: ingredients,Smooth gate (primary),History 20+,NDCG@10,3222,-9.861748506251409e-05,-0.0029013295683538087,0.0025586624260747213,validation
+Ablation: ingredients,Smooth gate (primary),History 20+,MRR,3222,0.0005346508600160943,-0.001906136763559483,0.002771170767583556,validation
+Ablation: tags,Smooth gate (primary),History 20+,AUC,3222,-0.0004187357748810268,-0.0029653922253258746,0.0024610593834057536,validation
+Ablation: tags,Smooth gate (primary),History 20+,HR@10,3222,-0.00023794744465135498,-0.005428046761845651,0.004935728326091446,validation
+Ablation: tags,Smooth gate (primary),History 20+,NDCG@10,3222,-0.00029798700397117033,-0.002276908394134591,0.0017614965155720343,validation
+Ablation: tags,Smooth gate (primary),History 20+,MRR,3222,1.5292386827753133e-05,-0.001499380370310407,0.001760971436069202,validation
+Ablation: no content variation,Smooth gate (primary),History 20+,AUC,3222,-0.005316832195323814,-0.00860013125905234,-0.001783311349058554,validation
+Ablation: no content variation,Smooth gate (primary),History 20+,HR@10,3222,-0.017251189737223255,-0.023463687150838044,-0.011162450858679895,validation
+Ablation: no content variation,Smooth gate (primary),History 20+,NDCG@10,3222,-0.009384277052263272,-0.01170523672789148,-0.006802830659878427,validation
+Ablation: no content variation,Smooth gate (primary),History 20+,MRR,3222,-0.0072643240357642405,-0.00933267596918344,-0.0049993819227380654,validation
+Ablation: constant gate,Smooth gate (primary),History 20+,AUC,3222,-0.046108654045106556,-0.050101575755224545,-0.0423112113335402,validation
+Ablation: constant gate,Smooth gate (primary),History 20+,HR@10,3222,-0.024984481688392304,-0.030965497620525636,-0.018868585764535532,validation
+Ablation: constant gate,Smooth gate (primary),History 20+,NDCG@10,3222,-0.04827000092660302,-0.05310297141764949,-0.04298517255077629,validation
+Ablation: constant gate,Smooth gate (primary),History 20+,MRR,3222,-0.0559162888384943,-0.06197161093136481,-0.04968883545221525,validation
+Ablation: no BPR,Smooth gate (primary),All,AUC,8994,-0.0031993180638944484,-0.004274145726780816,-0.002165830461048111,development
+Ablation: no BPR,Smooth gate (primary),All,HR@10,8994,-0.000613371877547995,-0.0033346768215847577,0.0022332017641390547,development
+Ablation: no BPR,Smooth gate (primary),All,NDCG@10,8994,0.0011160762951337377,-6.71419168597897e-05,0.0023558917498182597,development
+Ablation: no BPR,Smooth gate (primary),All,MRR,8994,0.0013673930513026648,0.0003278878328059326,0.002452302168197479,development
+Ablation: no popularity,Smooth gate (primary),All,AUC,8994,-0.009354189830257207,-0.010799497350085308,-0.007946012851160051,development
+Ablation: no popularity,Smooth gate (primary),All,HR@10,8994,-0.015577051367578384,-0.019228050181602546,-0.011907290045215353,development
+Ablation: no popularity,Smooth gate (primary),All,NDCG@10,8994,-0.010308840691354007,-0.011905816850437758,-0.008734760427942077,development
+Ablation: no popularity,Smooth gate (primary),All,MRR,8994,-0.008442060084561751,-0.009939539859592736,-0.0070022957689662236,development
+Ablation: no calibration,Smooth gate (primary),All,AUC,8994,-0.03296305870580386,-0.034914837669557185,-0.031207128131717273,development
+Ablation: no calibration,Smooth gate (primary),All,HR@10,8994,-0.029245422874508927,-0.0344172040619671,-0.024273775109332128,development
+Ablation: no calibration,Smooth gate (primary),All,NDCG@10,8994,-0.02757022013444042,-0.03068522608294816,-0.02455267259869552,development
+Ablation: no calibration,Smooth gate (primary),All,MRR,8994,-0.028190186125818882,-0.03134052611109646,-0.02496839204980689,development
+Ablation: ingredients,Smooth gate (primary),All,AUC,8994,0.0012156067007634724,-0.0010027993199169854,0.003388696862723308,development
+Ablation: ingredients,Smooth gate (primary),All,HR@10,8994,-4.818026832703296e-05,-0.003912747387146984,0.004054925505892821,development
+Ablation: ingredients,Smooth gate (primary),All,NDCG@10,8994,-0.0001535698845655902,-0.0018167317534557132,0.001586015163249125,development
+Ablation: ingredients,Smooth gate (primary),All,MRR,8994,-0.00025485607770752805,-0.001812532281131352,0.0011248374797676163,development
+Ablation: tags,Smooth gate (primary),All,AUC,8994,-0.004465143428952635,-0.0061506133718775375,-0.0027064770031873225,development
+Ablation: tags,Smooth gate (primary),All,HR@10,8994,-0.0030575939515232377,-0.0069714068638351435,0.0002818082425320578,development
+Ablation: tags,Smooth gate (primary),All,NDCG@10,8994,-0.0016174402042992552,-0.003113780357920039,-0.00023737149746892613,development
+Ablation: tags,Smooth gate (primary),All,MRR,8994,-0.0014095300154952546,-0.002537898965263019,-0.00021169488458507108,development
+Ablation: no content variation,Smooth gate (primary),All,AUC,8994,-0.002387638054999628,-0.00475358919835444,4.90155474019713e-05,development
+Ablation: no content variation,Smooth gate (primary),All,HR@10,8994,-0.019264694981839744,-0.023812356385738632,-0.014925830183085045,development
+Ablation: no content variation,Smooth gate (primary),All,NDCG@10,8994,-0.009140811764657827,-0.011051061339297941,-0.007479306081671043,development
+Ablation: no content variation,Smooth gate (primary),All,MRR,8994,-0.0062609380018791155,-0.00776797010077652,-0.004792193017170017,development
+Ablation: constant gate,Smooth gate (primary),All,AUC,8994,-0.03798309984434067,-0.04124074776702981,-0.03507979046216001,development
+Ablation: constant gate,Smooth gate (primary),All,HR@10,8994,-0.02647691053294789,-0.03131504336224144,-0.022178720999184595,development
+Ablation: constant gate,Smooth gate (primary),All,NDCG@10,8994,-0.060549806340707384,-0.0646636380137646,-0.05654822585674446,development
+Ablation: constant gate,Smooth gate (primary),All,MRR,8994,-0.07098438565736952,-0.07604831116526425,-0.06614831552538081,development
+Ablation: no BPR,Smooth gate (primary),Warm items,AUC,8342,-0.00035054543274994044,-0.0015004555262526987,0.000938455756013747,development
+Ablation: no BPR,Smooth gate (primary),Warm items,HR@10,8342,0.0019359865739630782,-0.0010072025093902336,0.0051273675377607264,development
+Ablation: no BPR,Smooth gate (primary),Warm items,NDCG@10,8342,0.0022175619119921986,0.0009113915473268522,0.003595481151807364,development
+Ablation: no BPR,Smooth gate (primary),Warm items,MRR,8342,0.002232518307637239,0.0010448024361886853,0.0034723466656434204,development
+Ablation: no popularity,Smooth gate (primary),Warm items,AUC,8342,-0.012253496363781667,-0.01398921396747383,-0.010561149904099763,development
+Ablation: no popularity,Smooth gate (primary),Warm items,HR@10,8342,-0.011751778150723247,-0.01536631902821065,-0.007940741628706147,development
+Ablation: no popularity,Smooth gate (primary),Warm items,NDCG@10,8342,-0.009470524155788173,-0.011167478532809371,-0.007657982280485264,development
+Ablation: no popularity,Smooth gate (primary),Warm items,MRR,8342,-0.00880154520031024,-0.010532082645456277,-0.007203490372089463,development
+Ablation: no calibration,Smooth gate (primary),Warm items,AUC,8342,-0.014298919124110927,-0.01587922410692885,-0.012730811955566225,development
+Ablation: no calibration,Smooth gate (primary),Warm items,HR@10,8342,-0.03486973547510589,-0.04030907855829926,-0.029319208023655396,development
+Ablation: no calibration,Smooth gate (primary),Warm items,NDCG@10,8342,-0.0391660703570117,-0.04218248910121675,-0.03611906209424671,development
+Ablation: no calibration,Smooth gate (primary),Warm items,MRR,8342,-0.03944569931147316,-0.042470246955420454,-0.03614176990944063,development
+Ablation: ingredients,Smooth gate (primary),Warm items,AUC,8342,-0.0016981639095340843,-0.0036699117917365974,0.00022682435267322023,development
+Ablation: ingredients,Smooth gate (primary),Warm items,HR@10,8342,-0.005208583073603452,-0.008482078638216265,-0.0013919523695356843,development
+Ablation: ingredients,Smooth gate (primary),Warm items,NDCG@10,8342,-0.0019409666312510713,-0.003542630909967531,-0.0002124270677237165,development
+Ablation: ingredients,Smooth gate (primary),Warm items,MRR,8342,-0.0008674885131587877,-0.0024888894851907576,0.0008237924633507155,development
+Ablation: tags,Smooth gate (primary),Warm items,AUC,8342,-0.0032970510668904347,-0.004680251788140336,-0.001839731179573255,development
+Ablation: tags,Smooth gate (primary),Warm items,HR@10,8342,-0.0053943898345720455,-0.008533824822184934,-0.0022755833932709977,development
+Ablation: tags,Smooth gate (primary),Warm items,NDCG@10,8342,-0.0025259248989814007,-0.003960228271100602,-0.0011748894097806913,development
+Ablation: tags,Smooth gate (primary),Warm items,MRR,8342,-0.001605418910084761,-0.0028850040518715366,-0.00032532900465623077,development
+Ablation: no content variation,Smooth gate (primary),Warm items,AUC,8342,0.0015704567250059947,-0.0007175757212498999,0.003912945536641895,development
+Ablation: no content variation,Smooth gate (primary),Warm items,HR@10,8342,0.008369295932230479,0.004447124990010391,0.012445906257492208,development
+Ablation: no content variation,Smooth gate (primary),Warm items,NDCG@10,8342,-0.0006037767855822417,-0.002512582694300158,0.0011495908645241595,development
+Ablation: no content variation,Smooth gate (primary),Warm items,MRR,8342,-0.0027315982636199583,-0.004475050915381682,-0.0010956836515587174,development
+Ablation: constant gate,Smooth gate (primary),Warm items,AUC,8342,0.017271657476224722,0.015400523205865919,0.019156377367537836,development
+Ablation: constant gate,Smooth gate (primary),Warm items,HR@10,8342,0.0017901382562135375,-0.002469881323423641,0.006352243666586752,development
+Ablation: constant gate,Smooth gate (primary),Warm items,NDCG@10,8342,-0.05719830909960543,-0.06166704240778477,-0.05265231829670839,development
+Ablation: constant gate,Smooth gate (primary),Warm items,MRR,8342,-0.07230598543827803,-0.07757922676064138,-0.06681172931421113,development
+Ablation: no BPR,Smooth gate (primary),Cold items,AUC,2136,-0.019856975655430705,-0.020875447682584335,-0.018960278167915137,development
+Ablation: no BPR,Smooth gate (primary),Cold items,HR@10,2136,-0.015628901373283394,-0.02325998751560549,-0.00811875780274657,development
+Ablation: no BPR,Smooth gate (primary),Cold items,NDCG@10,2136,-0.006005751796756944,-0.008375479905958619,-0.0037378363976260745,development
+Ablation: no BPR,Smooth gate (primary),Cold items,MRR,2136,-0.004443993227296926,-0.0049379874196803855,-0.004008792518141323,development
+Ablation: no popularity,Smooth gate (primary),Cold items,AUC,2136,0.004501053370786521,0.0029887133270911476,0.005898833489388315,development
+Ablation: no popularity,Smooth gate (primary),Cold items,HR@10,2136,-0.04165106117353309,-0.05043734394506864,-0.032693313046192274,development
+Ablation: no popularity,Smooth gate (primary),Cold items,NDCG@10,2136,-0.015286311039724724,-0.0179358203182788,-0.012594873788960455,development
+Ablation: no popularity,Smooth gate (primary),Cold items,MRR,2136,-0.005650468650616448,-0.006238133666990006,-0.005118477167743954,development
+Ablation: no calibration,Smooth gate (primary),Cold items,AUC,2136,-0.15112125468164792,-0.15640364583333316,-0.14597892478152305,development
+Ablation: no calibration,Smooth gate (primary),Cold items,HR@10,2136,0.009753433208489388,0.0018408629837702874,0.017720427590511862,development
+Ablation: no calibration,Smooth gate (primary),Cold items,NDCG@10,2136,0.05426807547428235,0.04780918322871635,0.06106448069553309,development
+Ablation: no calibration,Smooth gate (primary),Cold items,MRR,2136,0.05296876497143673,0.04534206048786755,0.06101035659995048,development
+Ablation: ingredients,Smooth gate (primary),Cold items,AUC,2136,0.016474250936329593,0.006992188475343321,0.025542563007178515,development
+Ablation: ingredients,Smooth gate (primary),Cold items,HR@10,2136,0.028659488139825218,0.011344803370786518,0.04573735955056178,development
+Ablation: ingredients,Smooth gate (primary),Cold items,NDCG@10,2136,0.009504654368162764,0.003843232042732015,0.014992232983707875,development
+Ablation: ingredients,Smooth gate (primary),Cold items,MRR,2136,0.0028827601286188203,0.0009360724366060257,0.00479964455541396,development
+Ablation: tags,Smooth gate (primary),Cold items,AUC,2136,-0.006280040574282146,-0.013768123829588015,0.001194707787141072,development
+Ablation: tags,Smooth gate (primary),Cold items,HR@10,2136,0.010689762796504371,-0.006023720349563047,0.025905898876404505,development
+Ablation: tags,Smooth gate (primary),Cold items,NDCG@10,2136,0.004211791378311492,-0.001024200077432317,0.009160831857063496,development
+Ablation: tags,Smooth gate (primary),Cold items,MRR,2136,0.0006576900574464594,-0.0009022436291952729,0.002231551563746548,development
+Ablation: no content variation,Smooth gate (primary),Cold items,AUC,2136,-0.031745084269662924,-0.04233745903558049,-0.02191341877340821,development
+Ablation: no content variation,Smooth gate (primary),Cold items,HR@10,2136,-0.20379213483146066,-0.2209275514981272,-0.1858994616104868,development
+Ablation: no content variation,Smooth gate (primary),Cold items,NDCG@10,2136,-0.06693025846938713,-0.07271122387058372,-0.06109473764386106,development
+Ablation: no content variation,Smooth gate (primary),Cold items,MRR,2136,-0.03030192313077138,-0.03241413489393969,-0.028130782557770764,development
+Ablation: constant gate,Smooth gate (primary),Cold items,AUC,2136,-0.39415597690387016,-0.39975732872971415,-0.38879295899656763,development
+Ablation: constant gate,Smooth gate (primary),Cold items,HR@10,2136,-0.20379213483146066,-0.2209275514981272,-0.1858994616104868,development
+Ablation: constant gate,Smooth gate (primary),Cold items,NDCG@10,2136,-0.06693025846938713,-0.07271122387058372,-0.06109473764386106,development
+Ablation: constant gate,Smooth gate (primary),Cold items,MRR,2136,-0.04440064676705109,-0.046454655293646424,-0.04236196010040443,development
+Ablation: no BPR,Smooth gate (primary),History 1,AUC,1564,-0.001697783461210571,-0.004284283088235297,0.0009958359974424546,development
+Ablation: no BPR,Smooth gate (primary),History 1,HR@10,1564,0.0010017050298380223,-0.006908567774936062,0.009027067348678601,development
+Ablation: no BPR,Smooth gate (primary),History 1,NDCG@10,1564,0.0034922471448720215,0.000208143344286638,0.006777635169631957,development
+Ablation: no BPR,Smooth gate (primary),History 1,MRR,1564,0.004022521214523046,0.0010120986846761002,0.007266966794600265,development
+Ablation: no popularity,Smooth gate (primary),History 1,AUC,1564,-0.008311167945439044,-0.012165553069053713,-0.004396719149616359,development
+Ablation: no popularity,Smooth gate (primary),History 1,HR@10,1564,-0.011924552429667518,-0.020761402387041765,-0.003068520886615517,development
+Ablation: no popularity,Smooth gate (primary),History 1,NDCG@10,1564,-0.007118560050255252,-0.011017211254748574,-0.0031601504244663427,development
+Ablation: no popularity,Smooth gate (primary),History 1,MRR,1564,-0.005416621003631447,-0.00924280861826119,-0.0013736725612790348,development
+Ablation: no calibration,Smooth gate (primary),History 1,AUC,1564,-0.03775793904518329,-0.04283866288363168,-0.033197759484228505,development
+Ablation: no calibration,Smooth gate (primary),History 1,HR@10,1564,-0.03309889173060528,-0.046080562659846544,-0.01931798806479113,development
+Ablation: no calibration,Smooth gate (primary),History 1,NDCG@10,1564,-0.03681890956775787,-0.045333897849244936,-0.028607490864089882,development
+Ablation: no calibration,Smooth gate (primary),History 1,MRR,1564,-0.03902879247558301,-0.04832941133055489,-0.03040450103593913,development
+Ablation: ingredients,Smooth gate (primary),History 1,AUC,1564,0.004935741687979541,-0.0001314444799658964,0.010845471014492757,development
+Ablation: ingredients,Smooth gate (primary),History 1,HR@10,1564,-0.0030690537084398983,-0.01366261722080136,0.007634537510656436,development
+Ablation: ingredients,Smooth gate (primary),History 1,NDCG@10,1564,0.00041829430640810184,-0.004040555708363091,0.005026733264166225,development
+Ablation: ingredients,Smooth gate (primary),History 1,MRR,1564,0.0016726508071216156,-0.001922270828386449,0.0053900950890068845,development
+Ablation: tags,Smooth gate (primary),History 1,AUC,1564,-0.004284047314578005,-0.00862413549658994,0.00011815190750213469,development
+Ablation: tags,Smooth gate (primary),History 1,HR@10,1564,0.0004582267689684576,-0.008643702046035805,0.010051150895140663,development
+Ablation: tags,Smooth gate (primary),History 1,NDCG@10,1564,0.0014785842679496562,-0.0018642171851492488,0.005350718261562494,development
+Ablation: tags,Smooth gate (primary),History 1,MRR,1564,0.0015794006691415778,-0.0011205885243559322,0.004278742673107183,development
+Ablation: no content variation,Smooth gate (primary),History 1,AUC,1564,0.005433343989769824,-0.0016994178921568622,0.012395790707587381,development
+Ablation: no content variation,Smooth gate (primary),History 1,HR@10,1564,-0.004699488491048593,-0.017963022165387893,0.008343456947996583,development
+Ablation: no content variation,Smooth gate (primary),History 1,NDCG@10,1564,0.0007201590709054066,-0.004338431423398981,0.005671282028482209,development
+Ablation: no content variation,Smooth gate (primary),History 1,MRR,1564,0.0019211180501491198,-0.0021794890858969984,0.006113618228713955,development
+Ablation: constant gate,Smooth gate (primary),History 1,AUC,1564,-0.03358940750213129,-0.042405567988064725,-0.025844178921568605,development
+Ablation: constant gate,Smooth gate (primary),History 1,HR@10,1564,-0.027866581415174764,-0.04161524936061382,-0.014596920289855065,development
+Ablation: constant gate,Smooth gate (primary),History 1,NDCG@10,1564,-0.07824723630313722,-0.08967282818527379,-0.06648468265329643,development
+Ablation: constant gate,Smooth gate (primary),History 1,MRR,1564,-0.09219413048301468,-0.10494696332606333,-0.07887563083276528,development
+Ablation: no BPR,Smooth gate (primary),History 2-4,AUC,1977,-0.0026047883999325565,-0.004863178637666487,-0.00023248609003540807,development
+Ablation: no BPR,Smooth gate (primary),History 2-4,HR@10,1977,-0.0014584387118529757,-0.008171261170123083,0.004925181251053784,development
+Ablation: no BPR,Smooth gate (primary),History 2-4,NDCG@10,1977,0.002194688065646976,-0.0005289911217838642,0.005061799969828335,development
+Ablation: no BPR,Smooth gate (primary),History 2-4,MRR,1977,0.003011677156941262,0.0006850038873407547,0.005311019312336561,development
+Ablation: no popularity,Smooth gate (primary),History 2-4,AUC,1977,-0.009155201483729558,-0.012529595557241592,-0.00613183379699881,development
+Ablation: no popularity,Smooth gate (primary),History 2-4,HR@10,1977,-0.019844882819086158,-0.02848023098971506,-0.012063100657561965,development
+Ablation: no popularity,Smooth gate (primary),History 2-4,NDCG@10,1977,-0.013061375576971868,-0.016465461859211158,-0.009374026880533513,development
+Ablation: no popularity,Smooth gate (primary),History 2-4,MRR,1977,-0.01048545921506125,-0.013689309426398092,-0.007053720710613602,development
+Ablation: no calibration,Smooth gate (primary),History 2-4,AUC,1977,-0.032836368234699036,-0.036834756997133705,-0.02862105357443938,development
+Ablation: no calibration,Smooth gate (primary),History 2-4,HR@10,1977,-0.03209408194233687,-0.04297799696509865,-0.01999641713033215,development
+Ablation: no calibration,Smooth gate (primary),History 2-4,NDCG@10,1977,-0.030407884404749456,-0.03730051484423756,-0.02350001089767237,development
+Ablation: no calibration,Smooth gate (primary),History 2-4,MRR,1977,-0.03085499497157404,-0.03805620802796246,-0.023872891439769506,development
+Ablation: ingredients,Smooth gate (primary),History 2-4,AUC,1977,0.003319296914516944,-0.0016378656634631567,0.007884937194402294,development
+Ablation: ingredients,Smooth gate (primary),History 2-4,HR@10,1977,-0.0017366380037093243,-0.011415022761760239,0.007949966278873712,development
+Ablation: ingredients,Smooth gate (primary),History 2-4,NDCG@10,1977,-0.0006883102109163018,-0.004633934212830344,0.003418264687318075,development
+Ablation: ingredients,Smooth gate (primary),History 2-4,MRR,1977,-0.0002287437552019991,-0.003645039861628953,0.002979051291056143,development
+Ablation: tags,Smooth gate (primary),History 2-4,AUC,1977,-0.007454476479514418,-0.011096849182262688,-0.003636104788399939,development
+Ablation: tags,Smooth gate (primary),History 2-4,HR@10,1977,-0.008084640026976902,-0.01607043500252908,-0.0004377423705951784,development
+Ablation: tags,Smooth gate (primary),History 2-4,NDCG@10,1977,-0.002844113206732414,-0.006035369486059143,0.00036419459333885936,development
+Ablation: tags,Smooth gate (primary),History 2-4,MRR,1977,-0.0017050312657238503,-0.004407640070248018,0.0009197609479260737,development
+Ablation: no content variation,Smooth gate (primary),History 2-4,AUC,1977,-0.001716489630753666,-0.007825740810993078,0.004250298221210585,development
+Ablation: no content variation,Smooth gate (primary),History 2-4,HR@10,1977,-0.019617265216658235,-0.03014415781487103,-0.00893462316641375,development
+Ablation: no content variation,Smooth gate (primary),History 2-4,NDCG@10,1977,-0.008221784215301358,-0.012353089489176055,-0.0037739259290802724,development
+Ablation: no content variation,Smooth gate (primary),History 2-4,MRR,1977,-0.00494710220310389,-0.008550609598011736,-0.0014926894364757034,development
+Ablation: constant gate,Smooth gate (primary),History 2-4,AUC,1977,-0.035837337717079754,-0.042166427457427005,-0.028852585988872022,development
+Ablation: constant gate,Smooth gate (primary),History 2-4,HR@10,1977,-0.03618276850446805,-0.04698280222559434,-0.024915486427246687,development
+Ablation: constant gate,Smooth gate (primary),History 2-4,NDCG@10,1977,-0.07339900977967785,-0.08257921973289802,-0.06303374467564929,development
+Ablation: constant gate,Smooth gate (primary),History 2-4,MRR,1977,-0.08429638524183064,-0.09569233645691164,-0.07160716679872417,development
+Ablation: no BPR,Smooth gate (primary),History 5-19,AUC,2785,-0.0034356074207061637,-0.0051798129862357985,-0.0017061198384201043,development
+Ablation: no BPR,Smooth gate (primary),History 5-19,HR@10,2785,0.0011849192100538595,-0.003879114302812686,0.006170107719928184,development
+Ablation: no BPR,Smooth gate (primary),History 5-19,NDCG@10,2785,0.00032670288312985327,-0.0017776580700705794,0.0024897460090728407,development
+Ablation: no BPR,Smooth gate (primary),History 5-19,MRR,2785,-0.0003281151065319407,-0.0023478190967483477,0.001622098085185002,development
+Ablation: no popularity,Smooth gate (primary),History 5-19,AUC,2785,-0.008323129862357868,-0.010907605475763043,-0.005726547725912624,development
+Ablation: no popularity,Smooth gate (primary),History 5-19,HR@10,2785,-0.010406941950927588,-0.016950029922202278,-0.0037939856373429056,development
+Ablation: no popularity,Smooth gate (primary),History 5-19,NDCG@10,2785,-0.009338653590509501,-0.01200480539948444,-0.006444677892888826,development
+Ablation: no popularity,Smooth gate (primary),History 5-19,MRR,2785,-0.00906836667501557,-0.011516733057941504,-0.0066507100627364365,development
+Ablation: no calibration,Smooth gate (primary),History 5-19,AUC,2785,-0.031069569120287254,-0.03405978306403346,-0.027997528426092207,development
+Ablation: no calibration,Smooth gate (primary),History 5-19,HR@10,2785,-0.026038300418910837,-0.03534784560143628,-0.016403351286654697,development
+Ablation: no calibration,Smooth gate (primary),History 5-19,NDCG@10,2785,-0.028623774366647228,-0.03364535972825766,-0.022970822491454938,development
+Ablation: no calibration,Smooth gate (primary),History 5-19,MRR,2785,-0.030781398933937637,-0.0366543810547811,-0.02523003608873062,development
+Ablation: ingredients,Smooth gate (primary),History 5-19,AUC,2785,0.0009793536804308801,-0.002835335876720529,0.004890687462597238,development
+Ablation: ingredients,Smooth gate (primary),History 5-19,HR@10,2785,0.005350089766606823,-0.0016467684021543969,0.01256792339916217,development
+Ablation: ingredients,Smooth gate (primary),History 5-19,NDCG@10,2785,0.000982934761948864,-0.00206873294622247,0.00414088058343006,development
+Ablation: ingredients,Smooth gate (primary),History 5-19,MRR,2785,-0.0006240558998853862,-0.0035477227184689346,0.0023746261783705413,development
+Ablation: tags,Smooth gate (primary),History 5-19,AUC,2785,-0.005706433273488929,-0.00885646693596648,-0.0024237567324955083,development
+Ablation: tags,Smooth gate (primary),History 5-19,HR@10,2785,-0.001412327947336924,-0.007899461400359064,0.005662178336325553,development
+Ablation: tags,Smooth gate (primary),History 5-19,NDCG@10,2785,-0.0037183537950641323,-0.006422151736460481,-0.0008493850103091549,development
+Ablation: tags,Smooth gate (primary),History 5-19,MRR,2785,-0.004876274379740483,-0.007333654013156778,-0.0025696663317772315,development
+Ablation: no content variation,Smooth gate (primary),History 5-19,AUC,2785,-0.0018856373429084372,-0.005916630011968878,0.002477511220825848,development
+Ablation: no content variation,Smooth gate (primary),History 5-19,HR@10,2785,-0.01637342908438061,-0.02385412926391383,-0.008890484739676841,development
+Ablation: no content variation,Smooth gate (primary),History 5-19,NDCG@10,2785,-0.01082278200375525,-0.01405636088726475,-0.007567257354854936,development
+Ablation: no content variation,Smooth gate (primary),History 5-19,MRR,2785,-0.009338009083167403,-0.012203638244498988,-0.006609811682289865,development
+Ablation: constant gate,Smooth gate (primary),History 5-19,AUC,2785,-0.03217175344105326,-0.037444641681627734,-0.027130397965290248,development
+Ablation: constant gate,Smooth gate (primary),History 5-19,HR@10,2785,-0.01910233393177738,-0.027015858767205296,-0.011626122082585273,development
+Ablation: constant gate,Smooth gate (primary),History 5-19,NDCG@10,2785,-0.05703805362744932,-0.06436933427460138,-0.05001064444324882,development
+Ablation: constant gate,Smooth gate (primary),History 5-19,MRR,2785,-0.0688255075294369,-0.07790740480891882,-0.060304135138687084,development
+Ablation: no BPR,Smooth gate (primary),History 20+,AUC,2668,-0.004273425787106446,-0.006071031671664157,-0.0024793337706146956,development
+Ablation: no BPR,Smooth gate (primary),History 20+,HR@10,2668,-0.0028110944527736134,-0.007566060719640173,0.0025304535232383795,development
+Ablation: no BPR,Smooth gate (primary),History 20+,NDCG@10,2668,-0.0002521177554151864,-0.002203477042295657,0.0019615115700805136,development
+Ablation: no BPR,Smooth gate (primary),History 20+,MRR,2668,0.0003623780945729773,-0.0013933664785469124,0.0021410395178359464,development
+Ablation: no popularity,Smooth gate (primary),History 20+,AUC,2668,-0.011189342828585707,-0.013855619065467275,-0.008810561125687165,development
+Ablation: no popularity,Smooth gate (primary),History 20+,HR@10,2668,-0.019952523738130935,-0.02559970014992508,-0.014497594952523746,development
+Ablation: no popularity,Smooth gate (primary),History 20+,NDCG@10,2668,-0.011152097261692797,-0.013768731568603088,-0.008652684086794869,development
+Ablation: no popularity,Smooth gate (primary),History 20+,MRR,2668,-0.00804765333312382,-0.010836784898784126,-0.005544325572189108,development
+Ablation: no calibration,Smooth gate (primary),History 20+,AUC,2668,-0.03222266991504248,-0.035272820620939546,-0.029255349668915527,development
+Ablation: no calibration,Smooth gate (primary),History 20+,HR@10,2668,-0.028223388305847075,-0.03600965142428791,-0.020500530984507784,development
+Ablation: no calibration,Smooth gate (primary),History 20+,NDCG@10,2668,-0.01894609679380872,-0.023546385527011406,-0.014572847556239919,development
+Ablation: no calibration,Smooth gate (primary),History 20+,MRR,2668,-0.01715703954047414,-0.021952682822261576,-0.012474944543776534,development
+Ablation: ingredients,Smooth gate (primary),History 20+,AUC,2668,-0.002277392553723138,-0.0062218812468765655,0.0012663629122938538,development
+Ablation: ingredients,Smooth gate (primary),History 20+,HR@10,2668,-0.0026611694152923536,-0.00900893303348325,0.00422304472763618,development
+Ablation: ingredients,Smooth gate (primary),History 20+,NDCG@10,2668,-0.001278899498519958,-0.003985582935235971,0.0014501512091810497,development
+Ablation: ingredients,Smooth gate (primary),History 20+,MRR,2668,-0.0010187328860661775,-0.003324793513575246,0.0014131881832265534,development
+Ablation: tags,Smooth gate (primary),History 20+,AUC,2668,-0.0010604697651174406,-0.003527320714642678,0.001564213986756618,development
+Ablation: tags,Smooth gate (primary),History 20+,HR@10,2668,-0.003110944527736133,-0.009659389055472268,0.0031235944527736145,development
+Ablation: tags,Smooth gate (primary),History 20+,NDCG@10,2668,-0.000330335780950964,-0.0027598080080970104,0.0019149586565674528,development
+Ablation: tags,Smooth gate (primary),History 20+,MRR,2668,0.0006760777188948822,-0.001143451585018404,0.002385749431270431,development
+Ablation: no content variation,Smooth gate (primary),History 20+,AUC,2668,-0.007993690654672663,-0.012162466423038467,-0.004016591704147917,development
+Ablation: no content variation,Smooth gate (primary),History 20+,HR@10,2668,-0.030559720139930035,-0.037851699150424904,-0.023243690654672692,development
+Ablation: no content variation,Smooth gate (primary),History 20+,NDCG@10,2668,-0.013846654619235156,-0.01675658995559575,-0.010893785734729355,development
+Ablation: no content variation,Smooth gate (primary),History 20+,MRR,2668,-0.008818863818282,-0.011357120655590152,-0.006298758470440557,development
+Ablation: constant gate,Smooth gate (primary),History 20+,AUC,2668,-0.04821492378810595,-0.053290458676911616,-0.04303668712518732,development
+Ablation: constant gate,Smooth gate (primary),History 20+,HR@10,2668,-0.026168165917041478,-0.03338502623688163,-0.01848950524737633,development
+Ablation: constant gate,Smooth gate (primary),History 20+,NDCG@10,2668,-0.04431988716767096,-0.05020520148603644,-0.03835338431458554,development
+Ablation: constant gate,Smooth gate (primary),History 20+,MRR,2668,-0.05094038696940241,-0.05807618651935019,-0.04381338531923382,development
